@@ -1,0 +1,225 @@
+.telo{
+    margin: 0;
+    min-height: 100vh;
+    background-color: rgb(240, 248, 255);
+    color: palevioletred;
+    font-family: Inter, Arial, sans-serif;
+}
+
+.main{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 28px;
+    padding-top: 38px;
+    padding-bottom: 30px;
+    box-sizing: border-box;
+}
+
+.logo{
+    width: 256px;
+    height: 256px;
+    object-fit: contain;
+}
+
+.Playbutton,
+.Mixmodebutton,
+.Topicsbutton,
+.ScoreLeaderboardbutton,
+.Difficultybutton{
+    width: 448px;
+    max-width: 90vw;
+    height: 92px;
+    border: none;
+    border-radius: 24px;
+    padding: 0 24px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.10),
+                0 4px 6px -4px rgba(0, 0, 0, 0.10);
+    text-decoration: none;
+    color: white;
+    transition: transform 0.2s;
+}
+
+.Playbutton{
+    background: linear-gradient(180deg, #FF4FA3 0%, #FF6BB5 100%);
+}
+
+.Mixmodebutton{
+    background: linear-gradient(180deg, #FF69B4 0%, #9B7FFF 100%);
+}
+
+.Topicsbutton{
+    background: linear-gradient(180deg, #9B7FFF 0%, #7B5CFF 100%);
+}
+
+.ScoreLeaderboardbutton{
+    background: linear-gradient(180deg, #7B5CFF 0%, #5A3EEA 100%);
+}
+
+.Difficultybutton{
+    background: linear-gradient(180deg, #8B6FFF 0%, #FF4FA3 100%);
+}
+
+.Playbutton:hover,
+.Mixmodebutton:hover,
+.Topicsbutton:hover,
+.ScoreLeaderboardbutton:hover,
+.Difficultybutton:hover{
+    transform: scale(1.02);
+}
+
+.top {
+    display: flex;
+    flex-direction: row;  
+    flex-wrap: nowrap;     
+    justify-content: center;
+    gap: 12px;
+}
+
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: center;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-container{
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.18);
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.icon{
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.button-text{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: 0.5px;
+    color: white;
+}
+
+.arrow{
+    font-size: 28px;
+    font-weight: 400;
+    color: white;
+    line-height: 1;
+}
+
+.levelbox,
+.scorebox,
+.difficultybox{
+    width: 150px;
+    height: 70px;
+    background: #F1DDF1;
+    border-radius: 999px;
+    box-shadow: 0 6px 12px -6px rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 18px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.bottom{
+    width: 448px;
+    max-width: 90vw;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.progress-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #8B6FFF;
+    letter-spacing: 0.2px;
+}
+
+.progressbar{
+    width: 100%;
+    height: 10px;
+    background: #EFD9E8;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.progressfill{
+    width: 70%;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #8B6FFF 0%, #FF4FA3 100%);
+}
+
+.stat-label{
+    font-size: 11px;
+    font-weight: 700;
+    color: #8B6FFF;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.stat-value{
+    font-size: 15px;
+    font-weight: 700;
+    color: #FF4FA3;
+    line-height: 1;
+}
+
+@media (max-width: 600px){
+    .top{
+        gap: 10px;
+    }
+
+    .levelbox,
+    .scorebox,
+    .difficultybox{
+        width: 120px;
+        height: 64px;
+        padding: 0 14px;
+    }
+
+    .stat-value{
+        font-size: 14px;
+    }
+
+    .logo{
+        width: 220px;
+        height: 220px;
+    }
+}
